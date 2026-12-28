@@ -1458,8 +1458,13 @@ button {
 
 @media (max-width: 760px) {
   .site-nav,
-  .header-actions .pill-btn {
+  .header-actions .pill-btn,
+  .hero-media {
     display: none;
+  }
+  .hero {
+    padding-top: 40px;
+    padding-bottom: 52px;
   }
   .menu-btn {
     display: grid;
